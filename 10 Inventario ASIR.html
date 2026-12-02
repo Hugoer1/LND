@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventario ASIR</title>
+</head>
+
+<body>
+
+    <h1>Inventario de equipos informáticos</h1>
+
+    <h2>Empresa Informática ASIR</h2>
+
+    <p>
+        Bienvenido a nuestra página de inventario.
+        Aquí podemos consultar y registrar los equipos informáticos
+        de nuestra empresa.
+    </p>
+
+    <hr>
+
+    <h2>Tabla de inventario</h2>
+
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Equipo</th>
+            <th>Marca</th>
+            <th>Modelo</th>
+            <th>Estado</th>
+            <th>Precio</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Ordenador</td>
+            <td>HP</td>
+            <td>ProDesk</td>
+            <td>Disponible</td>
+            <td>500 €</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Monitor</td>
+            <td>Samsung</td>
+            <td>LED 24</td>
+            <td>Disponible</td>
+            <td>150 €</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Teclado</td>
+            <td>Logitech</td>
+            <td>K120</td>
+            <td>En uso</td>
+            <td>20 €</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Ratón</td>
+            <td>HP</td>
+            <td>USB</td>
+            <td>Disponible</td>
+            <td>15 €</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h2>Formulario de registro de equipos</h2>
+
+    <form>
+
+        <label>Nombre del equipo:</label>
+        <input type="text" name="equipo">
+        <br><br>
+
+        <label>Marca:</label>
+        <input type="text" name="marca">
+        <br><br>
+
+        <label>Modelo:</label>
+        <input type="text" name="modelo">
+        <br><br>
+
+        <label>Estado:</label>
+        <select name="estado">
+            <option>Disponible</option>
+            <option>En uso</option>
+            <option>Averiado</option>
+        </select>
+        <br><br>
+
+        <label>Precio:</label>
+        <input type="number" name="precio">
+        <br><br>
+
+        <label>Fecha de registro:</label>
+        <input type="date" name="fecha">
+        <br><br>
+
+        <input type="submit" value="Registrar equipo">
+        <input type="reset" value="Borrar">
+
+    </form>
+
+    <hr>
+
+    <p>Empresa Informática ASIR - 2026</p>
+
+</body>
+</html>

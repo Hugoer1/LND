@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Página multimedia - ASIR Solutions</title>
+  </head>
+  <body>
+    <div id="cabecera">
+      <div class="titulo">Página multimedia</div>
+      <div id="menu">
+        <a href="#video">Vídeo</a>
+        <a href="#audio">Audio</a>
+      </div>
+    </div>
+
+    <div id="contenido">
+      <div id="video" class="seccion">
+        <div class="titulo-seccion">Vídeo</div>
+        <div class="caja">
+          <video controls width="640" poster="multimedia/portada.jpg">
+            <source src="multimedia/presentacion.mp4" type="video/mp4" />
+            <source src="multimedia/presentacion.webm" type="video/webm" />
+            Tu navegador no soporta vídeo HTML5.
+          </video>
+          <div class="texto">Presentación de ASIR Solutions.</div>
+        </div>
+      </div>
+
+      <div id="audio" class="seccion">
+        <div class="titulo-seccion">Audio</div>
+        <div class="caja">
+          <div class="texto">Podcast: introducción a las redes.</div>
+          <audio controls>
+            <source src="multimedia/podcast.mp3" type="audio/mpeg" />
+            <source src="multimedia/podcast.ogg" type="audio/ogg" />
+            Tu navegador no soporta audio HTML5.
+          </audio>
+        </div>
+      </div>
+    </div>
+
+    <div id="pie">
+      <span>© 2026 ASIR Solutions. Empresa ficticia.</span>
+    </div>
+  </body>
+</html>
